@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Cyber Security Government Smart Contracts — Index
 
 Unaudited / educational only. Testnet first. No mainnet deployment.

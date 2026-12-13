@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Cyber Security Government Smart Contracts Suite
 
 A suite of **10 original Solidity smart contracts** for government cyber
@@ -79,3 +81,7 @@ for f in contracts/*.sol; do ./.bin/solc --bin --optimize -o /tmp/cyber-out "$f"
 ```
 
 See [`COMPILE-REPORT.md`](COMPILE-REPORT.md) for the per-contract results.
+
+## Contribute
+
+Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
